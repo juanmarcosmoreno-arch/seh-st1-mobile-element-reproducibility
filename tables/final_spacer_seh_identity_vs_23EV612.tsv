@@ -1,0 +1,93 @@
+sample_id	accession	analysis_group	tree_phylo_group	st	country	source	feature	coordinate_gap_bp	between_features_sequence_length_bp	best_orientation_vs_23EV612	pident_vs_23EV612	alignment_length	query_length	reference_length	query_coverage_pct	matches	mismatches	indels	identical_to_23EV612
+cepa_17_barcode01		local_bovine	Uruguay ST1 bovine	ST1	Uruguay	milk/subclinical_mastitis	spacer	654	653	reverse_complement	99.847	653	653	653	100.000	652	1	0	FALSE
+cepa_17_barcode01		local_bovine	Uruguay ST1 bovine	ST1	Uruguay	milk/subclinical_mastitis	seh	654	653	reverse_complement	100.000	726	726	726	100.000	726	0	0	TRUE
+cepa_21_barcode03		local_bovine	Uruguay ST1 bovine	ST1	Uruguay	milk/subclinical_mastitis	spacer	654	653	same_as_fasta	99.847	653	653	653	100.000	652	1	0	FALSE
+cepa_21_barcode03		local_bovine	Uruguay ST1 bovine	ST1	Uruguay	milk/subclinical_mastitis	seh	654	653	same_as_fasta	100.000	726	726	726	100.000	726	0	0	TRUE
+cepa_30_barcode06		local_bovine	Uruguay ST1 bovine	ST1	Uruguay	milk/subclinical_mastitis	spacer	654	653	same_as_fasta	99.847	653	653	653	100.000	652	1	0	FALSE
+cepa_30_barcode06		local_bovine	Uruguay ST1 bovine	ST1	Uruguay	milk/subclinical_mastitis	seh	654	653	same_as_fasta	100.000	726	726	726	100.000	726	0	0	TRUE
+cepa_52_barcode09		local_bovine	Uruguay ST1 bovine	ST1	Uruguay	milk/subclinical_mastitis	spacer	654	653	same_as_fasta	99.847	653	653	653	100.000	652	1	0	FALSE
+cepa_52_barcode09		local_bovine	Uruguay ST1 bovine	ST1	Uruguay	milk/subclinical_mastitis	seh	654	653	same_as_fasta	100.000	726	726	726	100.000	726	0	0	TRUE
+cepa_98_barcode16		local_bovine	Uruguay ST1 bovine	ST1	Uruguay	milk/subclinical_mastitis	spacer	654	653	reverse_complement	99.847	653	653	653	100.000	652	1	0	FALSE
+cepa_98_barcode16		local_bovine	Uruguay ST1 bovine	ST1	Uruguay	milk/subclinical_mastitis	seh	654	653	reverse_complement	100.000	726	726	726	100.000	726	0	0	TRUE
+cepa_107_barcode19		local_bovine	Uruguay ST1 bovine	ST1	Uruguay	milk/subclinical_mastitis	spacer	654	653	same_as_fasta	99.847	653	653	653	100.000	652	1	0	FALSE
+cepa_107_barcode19		local_bovine	Uruguay ST1 bovine	ST1	Uruguay	milk/subclinical_mastitis	seh	654	653	same_as_fasta	100.000	726	726	726	100.000	726	0	0	TRUE
+cepa_202_barcode21		local_bovine	Uruguay ST1 bovine	ST1	Uruguay	milk/subclinical_mastitis	spacer	654	653	same_as_fasta	99.847	653	653	653	100.000	652	1	0	FALSE
+cepa_202_barcode21		local_bovine	Uruguay ST1 bovine	ST1	Uruguay	milk/subclinical_mastitis	seh	654	653	same_as_fasta	100.000	726	726	726	100.000	726	0	0	TRUE
+23EV612	CP160024	voss_2025_reference	New Zealand ST1 bovine	ST1	New Zealand	milk/mastitis	spacer	654	653	same_as_fasta	100.000	653	653	653	100.000	653	0	0	TRUE
+23EV612	CP160024	voss_2025_reference	New Zealand ST1 bovine	ST1	New Zealand	milk/mastitis	seh	654	653	same_as_fasta	100.000	726	726	726	100.000	726	0	0	TRUE
+GCF_051990345.1	GCF_051990345.1	public_bovine	China ST1 bovine	ST1	China: Shanghai	bulk tank milk	spacer	654	653	reverse_complement	99.847	653	653	653	100.000	652	1	0	FALSE
+GCF_051990345.1	GCF_051990345.1	public_bovine	China ST1 bovine	ST1	China: Shanghai	bulk tank milk	seh	654	653	reverse_complement	100.000	726	726	726	100.000	726	0	0	TRUE
+GCF_051990445.1	GCF_051990445.1	public_bovine	China ST1 bovine	ST1	China: Shanghai	bulk tank milk	spacer	654	653	reverse_complement	99.847	653	653	653	100.000	652	1	0	FALSE
+GCF_051990445.1	GCF_051990445.1	public_bovine	China ST1 bovine	ST1	China: Shanghai	bulk tank milk	seh	654	653	reverse_complement	100.000	726	726	726	100.000	726	0	0	TRUE
+GCF_051990565.1	GCF_051990565.1	public_bovine	China ST1 bovine	ST1	China: Shanghai	bulk tank milk	spacer	654	653	reverse_complement	99.847	653	653	653	100.000	652	1	0	FALSE
+GCF_051990565.1	GCF_051990565.1	public_bovine	China ST1 bovine	ST1	China: Shanghai	bulk tank milk	seh	654	653	reverse_complement	100.000	726	726	726	100.000	726	0	0	TRUE
+B1822_S7_L001	SRR29759017	voss_2025_phase1_pilot	New Zealand ST1 bovine	ST1	New Zealand	bovine	spacer	654	653	reverse_complement	100.000	653	653	653	100.000	653	0	0	TRUE
+B1822_S7_L001	SRR29759017	voss_2025_phase1_pilot	New Zealand ST1 bovine	ST1	New Zealand	bovine	seh	654	653	reverse_complement	100.000	726	726	726	100.000	726	0	0	TRUE
+B916_S394	SRR29759131	voss_2025_phase1_pilot	New Zealand ST1 bovine	ST1	New Zealand	bovine	spacer	654	653	reverse_complement	100.000	653	653	653	100.000	653	0	0	TRUE
+B916_S394	SRR29759131	voss_2025_phase1_pilot	New Zealand ST1 bovine	ST1	New Zealand	bovine	seh	654	653	reverse_complement	100.000	726	726	726	100.000	726	0	0	TRUE
+B1180_S15	SRR29759077	voss_2025_phase1_pilot	New Zealand ST1 bovine	ST1	New Zealand	bovine	spacer	654	653	same_as_fasta	100.000	653	653	653	100.000	653	0	0	TRUE
+B1180_S15	SRR29759077	voss_2025_phase1_pilot	New Zealand ST1 bovine	ST1	New Zealand	bovine	seh	654	653	same_as_fasta	100.000	726	726	726	100.000	726	0	0	TRUE
+B1055_S447	SRR29759140	voss_2025_phase1_pilot	New Zealand ST1 bovine	ST1	New Zealand	bovine	spacer	654	653	same_as_fasta	100.000	653	653	653	100.000	653	0	0	TRUE
+B1055_S447	SRR29759140	voss_2025_phase1_pilot	New Zealand ST1 bovine	ST1	New Zealand	bovine	seh	654	653	same_as_fasta	100.000	726	726	726	100.000	726	0	0	TRUE
+B414_S153	SRR29758407	voss_2025_phase1_pilot	New Zealand ST1 bovine	ST1	New Zealand	bovine	spacer	654	653	same_as_fasta	100.000	653	653	653	100.000	653	0	0	TRUE
+B414_S153	SRR29758407	voss_2025_phase1_pilot	New Zealand ST1 bovine	ST1	New Zealand	bovine	seh	654	653	same_as_fasta	100.000	726	726	726	100.000	726	0	0	TRUE
+LIC683_S687	SRR29758914	voss_2025_phase1_pilot	New Zealand ST1 bovine	ST1	New Zealand	bovine	spacer	654	653	reverse_complement	99.847	653	653	653	100.000	652	1	0	FALSE
+LIC683_S687	SRR29758914	voss_2025_phase1_pilot	New Zealand ST1 bovine	ST1	New Zealand	bovine	seh	654	653	reverse_complement	100.000	726	726	726	100.000	726	0	0	TRUE
+B935_S407	SRR29758790	voss_2025_phase1_pilot	New Zealand ST1 bovine	ST1	New Zealand	bovine	spacer	654	653	reverse_complement	100.000	653	653	653	100.000	653	0	0	TRUE
+B935_S407	SRR29758790	voss_2025_phase1_pilot	New Zealand ST1 bovine	ST1	New Zealand	bovine	seh	654	653	reverse_complement	100.000	726	726	726	100.000	726	0	0	TRUE
+B1512_S573	SRR29758869	voss_2025_phase1_pilot	New Zealand ST1 bovine	ST1	New Zealand	bovine	spacer	654	653	same_as_fasta	100.000	653	653	653	100.000	653	0	0	TRUE
+B1512_S573	SRR29758869	voss_2025_phase1_pilot	New Zealand ST1 bovine	ST1	New Zealand	bovine	seh	654	653	same_as_fasta	100.000	726	726	726	100.000	726	0	0	TRUE
+B1281_S57	SRR29758872	voss_2025_phase1_pilot	New Zealand ST1 bovine	ST1	New Zealand	bovine	spacer	654	653	reverse_complement	100.000	653	653	653	100.000	653	0	0	TRUE
+B1281_S57	SRR29758872	voss_2025_phase1_pilot	New Zealand ST1 bovine	ST1	New Zealand	bovine	seh	654	653	reverse_complement	100.000	726	726	726	100.000	726	0	0	TRUE
+B1247_S43	SRR29758886	voss_2025_phase1_pilot	New Zealand ST1 bovine	ST1	New Zealand	bovine	spacer	654	653	reverse_complement	100.000	653	653	653	100.000	653	0	0	TRUE
+B1247_S43	SRR29758886	voss_2025_phase1_pilot	New Zealand ST1 bovine	ST1	New Zealand	bovine	seh	654	653	reverse_complement	100.000	726	726	726	100.000	726	0	0	TRUE
+B1254_S46	SRR29758882	voss_2025_phase1_pilot	New Zealand ST1 bovine	ST1	New Zealand	bovine	spacer	654	653	reverse_complement	99.847	653	653	653	100.000	652	1	0	FALSE
+B1254_S46	SRR29758882	voss_2025_phase1_pilot	New Zealand ST1 bovine	ST1	New Zealand	bovine	seh	654	653	reverse_complement	100.000	726	726	726	100.000	726	0	0	TRUE
+B1225_S36	SRR29758893	voss_2025_phase1_pilot	New Zealand ST1 bovine	ST1	New Zealand	bovine	spacer	654	653	same_as_fasta	100.000	653	653	653	100.000	653	0	0	TRUE
+B1225_S36	SRR29758893	voss_2025_phase1_pilot	New Zealand ST1 bovine	ST1	New Zealand	bovine	seh	654	653	same_as_fasta	100.000	726	726	726	100.000	726	0	0	TRUE
+B842_S737	SRR29758539	voss_2025_phase1_pilot	New Zealand ST1 bovine	ST1	New Zealand	bovine	spacer	654	653	reverse_complement	100.000	653	653	653	100.000	653	0	0	TRUE
+B842_S737	SRR29758539	voss_2025_phase1_pilot	New Zealand ST1 bovine	ST1	New Zealand	bovine	seh	654	653	reverse_complement	100.000	726	726	726	100.000	726	0	0	TRUE
+B1611_S419	SRR29758423	voss_2025_phase1_pilot	New Zealand ST1 bovine	ST1	New Zealand	bovine	spacer	654	653	same_as_fasta	100.000	653	653	653	100.000	653	0	0	TRUE
+B1611_S419	SRR29758423	voss_2025_phase1_pilot	New Zealand ST1 bovine	ST1	New Zealand	bovine	seh	654	653	same_as_fasta	100.000	726	726	726	100.000	726	0	0	TRUE
+B1275_S53	SRR29758876	voss_2025_phase1_pilot	New Zealand ST1 bovine	ST1	New Zealand	bovine	spacer	654	653	reverse_complement	100.000	653	653	653	100.000	653	0	0	TRUE
+B1275_S53	SRR29758876	voss_2025_phase1_pilot	New Zealand ST1 bovine	ST1	New Zealand	bovine	seh	654	653	reverse_complement	100.000	726	726	726	100.000	726	0	0	TRUE
+B1572_S384	SRR29758644	voss_2025_phase1_pilot	New Zealand ST1 bovine	ST1	New Zealand	bovine	spacer	654	653	same_as_fasta	100.000	653	653	653	100.000	653	0	0	TRUE
+B1572_S384	SRR29758644	voss_2025_phase1_pilot	New Zealand ST1 bovine	ST1	New Zealand	bovine	seh	654	653	same_as_fasta	100.000	726	726	726	100.000	726	0	0	TRUE
+B1237_S41	SRR29758888	voss_2025_phase1_pilot	New Zealand ST1 bovine	ST1	New Zealand	bovine	spacer	654	653	reverse_complement	100.000	653	653	653	100.000	653	0	0	TRUE
+B1237_S41	SRR29758888	voss_2025_phase1_pilot	New Zealand ST1 bovine	ST1	New Zealand	bovine	seh	654	653	reverse_complement	100.000	726	726	726	100.000	726	0	0	TRUE
+B715_S678	SRR29758568	voss_2025_phase1_pilot	New Zealand ST1 bovine	ST1	New Zealand	bovine	spacer	654	653	reverse_complement	100.000	653	653	653	100.000	653	0	0	TRUE
+B715_S678	SRR29758568	voss_2025_phase1_pilot	New Zealand ST1 bovine	ST1	New Zealand	bovine	seh	654	653	reverse_complement	100.000	726	726	726	100.000	726	0	0	TRUE
+LIC673_S677	SRR29758702	voss_2025_phase1_pilot	New Zealand ST1 bovine	ST1	New Zealand	bovine	spacer	654	653	reverse_complement	100.000	653	653	653	100.000	653	0	0	TRUE
+LIC673_S677	SRR29758702	voss_2025_phase1_pilot	New Zealand ST1 bovine	ST1	New Zealand	bovine	seh	654	653	reverse_complement	100.000	726	726	726	100.000	726	0	0	TRUE
+B1287_S62	SRR29758696	voss_2025_phase1_pilot	New Zealand ST1 bovine	ST1	New Zealand	bovine	spacer	654	653	same_as_fasta	100.000	653	653	653	100.000	653	0	0	TRUE
+B1287_S62	SRR29758696	voss_2025_phase1_pilot	New Zealand ST1 bovine	ST1	New Zealand	bovine	seh	654	653	same_as_fasta	100.000	726	726	726	100.000	726	0	0	TRUE
+GCA_024360105.1	GCA_024360105.1	selected_non_bovine_ST1	Non-bovine ST1	ST1	Netherlands: UMCG Groningen	feces	spacer	654	653	same_as_fasta	99.847	653	653	653	100.000	652	1	0	FALSE
+GCA_024360105.1	GCA_024360105.1	selected_non_bovine_ST1	Non-bovine ST1	ST1	Netherlands: UMCG Groningen	feces	seh	654	653	same_as_fasta	100.000	726	726	726	100.000	726	0	0	TRUE
+GCA_024360085.1	GCA_024360085.1	selected_non_bovine_ST1	Non-bovine ST1	ST1	Netherlands: UMCG Groningen	Blood culture	spacer	654	653	same_as_fasta	99.847	653	653	653	100.000	652	1	0	FALSE
+GCA_024360085.1	GCA_024360085.1	selected_non_bovine_ST1	Non-bovine ST1	ST1	Netherlands: UMCG Groningen	Blood culture	seh	654	653	same_as_fasta	100.000	726	726	726	100.000	726	0	0	TRUE
+GCA_024360145.1	GCA_024360145.1	selected_non_bovine_ST1	Non-bovine ST1	ST1	Netherlands: UMCG Groningen	feces	spacer	654	653	reverse_complement	99.847	653	653	653	100.000	652	1	0	FALSE
+GCA_024360145.1	GCA_024360145.1	selected_non_bovine_ST1	Non-bovine ST1	ST1	Netherlands: UMCG Groningen	feces	seh	654	653	reverse_complement	100.000	726	726	726	100.000	726	0	0	TRUE
+GCA_030734435.1	GCA_030734435.1	selected_non_bovine_ST1	Non-bovine ST1	ST1	Australia: western New South Wales	Anterior nares	spacer	654	653	reverse_complement	99.847	653	653	653	100.000	652	1	0	FALSE
+GCA_030734435.1	GCA_030734435.1	selected_non_bovine_ST1	Non-bovine ST1	ST1	Australia: western New South Wales	Anterior nares	seh	654	653	reverse_complement	100.000	726	726	726	100.000	726	0	0	TRUE
+GCA_030725665.1	GCA_030725665.1	selected_non_bovine_ST1	Non-bovine ST1	ST1	Australia: western New South Wales	skin lesion	spacer	654	653	same_as_fasta	99.847	653	653	653	100.000	652	1	0	FALSE
+GCA_030725665.1	GCA_030725665.1	selected_non_bovine_ST1	Non-bovine ST1	ST1	Australia: western New South Wales	skin lesion	seh	654	653	same_as_fasta	100.000	726	726	726	100.000	726	0	0	TRUE
+GCA_029415515.1	GCA_029415515.1	selected_non_bovine_ST1	Non-bovine ST1	ST1	Spain	Sus scrofa	spacer	654	653	reverse_complement	99.694	653	653	653	100.000	651	2	0	FALSE
+GCA_029415515.1	GCA_029415515.1	selected_non_bovine_ST1	Non-bovine ST1	ST1	Spain	Sus scrofa	seh	654	653	reverse_complement	100.000	726	726	726	100.000	726	0	0	TRUE
+GCA_054561055.1	GCA_054561055.1	selected_non_bovine_ST1	Non-bovine ST1	ST1	South Korea: Gyeonggi-do, Anyang-si	Pleural fluid	spacer	654	653	reverse_complement	99.847	653	653	653	100.000	652	1	0	FALSE
+GCA_054561055.1	GCA_054561055.1	selected_non_bovine_ST1	Non-bovine ST1	ST1	South Korea: Gyeonggi-do, Anyang-si	Pleural fluid	seh	654	653	reverse_complement	100.000	726	726	726	100.000	726	0	0	TRUE
+GCA_054558875.1	GCA_054558875.1	selected_non_bovine_ST1	Non-bovine ST1	ST1	South Korea: Gyeonggi-do, Anyang-si	whole blood	spacer	654	653	reverse_complement	99.847	653	653	653	100.000	652	1	0	FALSE
+GCA_054558875.1	GCA_054558875.1	selected_non_bovine_ST1	Non-bovine ST1	ST1	South Korea: Gyeonggi-do, Anyang-si	whole blood	seh	654	653	reverse_complement	100.000	726	726	726	100.000	726	0	0	TRUE
+GCA_042841285.1	GCA_042841285.1	selected_non_bovine_ST1	Non-bovine ST1	ST1	China:Shanghai	Skin/soft tissue	spacer	654	653	reverse_complement	99.847	653	653	653	100.000	652	1	0	FALSE
+GCA_042841285.1	GCA_042841285.1	selected_non_bovine_ST1	Non-bovine ST1	ST1	China:Shanghai	Skin/soft tissue	seh	654	653	reverse_complement	100.000	726	726	726	100.000	726	0	0	TRUE
+GCA_042841385.1	GCA_042841385.1	selected_non_bovine_ST1	Non-bovine ST1	ST1	China:Shanghai	urine	spacer	654	653	reverse_complement	99.847	653	653	653	100.000	652	1	0	FALSE
+GCA_042841385.1	GCA_042841385.1	selected_non_bovine_ST1	Non-bovine ST1	ST1	China:Shanghai	urine	seh	654	653	reverse_complement	100.000	726	726	726	100.000	726	0	0	TRUE
+GCA_042840485.1	GCA_042840485.1	selected_non_bovine_ST1	Non-bovine ST1	ST1	China:Shanghai	sputum	spacer	654	653	same_as_fasta	99.847	653	653	653	100.000	652	1	0	FALSE
+GCA_042840485.1	GCA_042840485.1	selected_non_bovine_ST1	Non-bovine ST1	ST1	China:Shanghai	sputum	seh	654	653	same_as_fasta	100.000	726	726	726	100.000	726	0	0	TRUE
+GCA_042841405.1	GCA_042841405.1	selected_non_bovine_ST1	Non-bovine ST1	ST1	China:Shanghai	secretion	spacer	654	653	reverse_complement	99.847	653	653	653	100.000	652	1	0	FALSE
+GCA_042841405.1	GCA_042841405.1	selected_non_bovine_ST1	Non-bovine ST1	ST1	China:Shanghai	secretion	seh	654	653	reverse_complement	100.000	726	726	726	100.000	726	0	0	TRUE
+cepa_18_barcode02		local_ST2187_comparator	Uruguay ST2187	ST2187	Uruguay	milk/subclinical_mastitis	spacer	654	653	reverse_complement	99.847	653	653	653	100.000	652	1	0	FALSE
+cepa_18_barcode02		local_ST2187_comparator	Uruguay ST2187	ST2187	Uruguay	milk/subclinical_mastitis	seh	654	653	reverse_complement	100.000	726	726	726	100.000	726	0	0	TRUE
+GCA_001680935.1	GCA_001680935.1	public_bovine_australia	Australia ST1 bovine	ST1	Australia: Victoria	milk	spacer	654	653	same_as_fasta	100.000	653	653	653	100.000	653	0	0	TRUE
+GCA_001680935.1	GCA_001680935.1	public_bovine_australia	Australia ST1 bovine	ST1	Australia: Victoria	milk	seh	654	653	same_as_fasta	99.862	726	726	726	100.000	725	1	0	FALSE
+GCA_001681155.1	GCA_001681155.1	public_bovine_australia	Australia ST1 bovine	ST1	Australia: Victoria	milk filter	spacer	654	653	same_as_fasta	100.000	653	653	653	100.000	653	0	0	TRUE
+GCA_001681155.1	GCA_001681155.1	public_bovine_australia	Australia ST1 bovine	ST1	Australia: Victoria	milk filter	seh	654	653	same_as_fasta	100.000	726	726	726	100.000	726	0	0	TRUE

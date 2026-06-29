@@ -1,0 +1,42 @@
+path	category	description
+README.md	documentation	Overview, execution order and software versions for the reproducibility package.
+scripts/01_qc_nanopore.sh	local_pipeline	Nanopore read QC wrapper.
+scripts/02_filter_filtlong.sh	local_pipeline	Filtlong read filtering wrapper.
+scripts/03_assemble_flye.sh	local_pipeline	Flye assembly wrapper.
+scripts/04_polish_medaka.sh	local_pipeline	Medaka polishing wrapper.
+scripts/05_qc_assembly.sh	local_pipeline	Assembly QC wrapper.
+scripts/06_annotate.sh	local_pipeline	Bakta annotation wrapper.
+scripts/14_run_annotation_pipeline.sh	local_pipeline	Combined annotation pipeline wrapper.
+scripts/40_run_checkm2_for_paper_qc.sh	local_pipeline	CheckM2 QC wrapper.
+scripts/48_extract_seh_st1_bovine_loci.py	locus_analysis	Detects seh, nearest IS3-family transposase and IS3-seh gap in the main dataset.
+scripts/58_extract_seh_flanks_and_intergenic.py	locus_analysis	Extracts +/-10 kb, +/-20 kb and inter-feature IS3-seh spacer sequences.
+scripts/72_build_final_locus_tree_table.py	locus_analysis	Builds the final integrated genome/locus/tree table used in the manuscript.
+scripts/59_compare_is3_seh_spacers.py	sequence_identity	Compares IS3-seh spacer sequences against 23EV612.
+scripts/78_compare_final_spacer_and_seh_identity.py	sequence_identity	Calculates final spacer and seh identity summary for the 46 complete loci.
+scripts/60_screen_public_fastas_for_st1.py	public_screen	Screening script for public ST1 candidates.
+scripts/62_screen_local_nonst1_aureus_seh_context.py	comparator_analysis	Screens local non-ST1 S. aureus genomes for seh and IS3-seh context.
+scripts/63_compare_st1_st2187_seh_module.py	comparator_analysis	Compares the ST2187 module against ST1 representatives.
+scripts/65_formalize_st2187_comparison_levels.py	comparator_analysis	Defines nucleus/mobile-module/extended-context comparisons for ST2187.
+scripts/67_make_seh_synteny_figures_gggenes.R	figures	Generates gggenes synteny figures.
+scripts/75_make_final_paper_figures.R	figures	Generates final manuscript figures 1-4 and captions.
+scripts/76_make_supplementary_distance_figure.R	figures	Generates supplementary IS3-seh distance plot.
+scripts/77_make_gt_genomes_used_table.R	figures	Generates GT supplementary genome metadata table.
+scripts/68_build_seh_phylogenomics_set.py	phylogenomics	Builds the final phylogenomics input set.
+scripts/70_run_panaroo_iqtree_seh_st1.sh	phylogenomics	Runs Panaroo and IQ-TREE with -bb 1000 -alrt 1000.
+scripts/71_plot_seh_core_tree_R.R	phylogenomics	Original R tree plotting script.
+scripts/79_plot_rooted_core_tree_ggtree.R	phylogenomics	ggtree script rooting the unrooted IQ-TREE tree with cepa_18_barcode02 for visualization and parsing SH-aLRT/UFBoot.
+tables/final_genome_locus_tree_table.tsv	final_table	Final integrated genome metadata, locus status and phylogenetic group table.
+tables/supplementary_table_genomes_loci_tree.tsv	final_table	Supplementary table of genomes, loci and tree grouping.
+tables/final_spacer_seh_identity_vs_23EV612.tsv	final_table	Per-genome spacer and seh identity against 23EV612.
+tables/final_spacer_seh_identity_summary_vs_23EV612.tsv	final_table	Summary of spacer and seh identity across complete loci.
+tables/combined_seh_synteny_summary.tsv	final_table	Synteny summary per genome/locus.
+tables/combined_seh_synteny_features_normalized.tsv	final_table	Normalized feature table for synteny and flanking-context analysis.
+tables/combined_seh_synteny_group_conservation.tsv	final_table	Group-level flanking-gene Jaccard similarity table.
+tables/selected_12_non_bovine_st1_comparators.tsv	metadata	Selection table for the 12 non-bovine ST1 seh-positive comparators.
+tables/st1_seh_negative_search_summary.tsv	metadata	Public broad ST1 screen showing ST1 seh-positive/negative status.
+tables/local_nonst1_aureus_seh_context_summary.tsv	metadata	Local non-ST1 S. aureus seh/context screen.
+metadata/barcode_muestras.tsv	metadata	Local barcode-to-sample assignment table.
+metadata/voss_2025_phase1_pilot_20_bovine_seh_positive_runs.txt	metadata	Voss 2025 pilot run list.
+metadata/seh_st1_bovine_china_pending_accessions.tsv	metadata	Public Chinese bovine ST1 accessions used in the study.
+docs/bitacora_contexto_genomico_seh_ST1.md	documentation	Full analysis log/bitacora.
+docs/software_versions_reproducibility.md	documentation	Software versions and reproducibility notes.

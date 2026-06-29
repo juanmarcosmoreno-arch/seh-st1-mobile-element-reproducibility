@@ -1,0 +1,14 @@
+complete_is3_seh_654	contig_edge	gap_counts	group	interpretation	max_flanking_jaccard_vs_23EV612	mean_flanking_jaccard_vs_23EV612	min_flanking_jaccard_vs_23EV612	n	scope	seh_positive
+2	0		Australia ST1 bovine	complete conserved IS3-seh module				2	tree_group	2
+3	1		China ST1 bovine	mostly conserved; incomplete cases are contig-edge limited				4	tree_group	4
+21	1		New Zealand ST1 bovine	mostly conserved; incomplete cases are contig-edge limited				22	tree_group	22
+12	0		Non-bovine ST1	complete conserved IS3-seh module				12	tree_group	12
+7	0		Uruguay ST1 bovine	complete conserved IS3-seh module				7	tree_group	7
+1	0		Uruguay ST2187	complete conserved IS3-seh module				1	tree_group	1
+		654:1	local_ST2187_comparator		0.765	0.765	0.765	1	synteny_group	
+		654:7	local_bovine		1.000	0.867	0.133	7	synteny_group	
+		654:3	public_bovine		0.533	0.464	0.429	3	synteny_group	
+		654:2	public_bovine_australia		0.765	0.740	0.714	2	synteny_group	
+		654:12	selected_non_bovine_ST1		1.000	0.722	0.409	12	synteny_group	
+		654:20	voss_2025_phase1_pilot		1.000	0.991	0.875	20	synteny_group	
+		654:1	voss_2025_reference		1.000	1.000	1.000	1	synteny_group	

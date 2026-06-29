@@ -1,0 +1,5 @@
+assembly_accession	target_st	country	host	source	year	notes
+GCF_051259035.1	ST1	China: Shanghai	not_available	bulk tank milk	2018	BioSample SAMN27648641; strain SH48; scaffold assembly listed in existing public context metadata; download/re-annotate for seh ST1 bovine paper.
+GCF_051990345.1	ST1	China: Shanghai	not_available	bulk tank milk	2018	BioSample SAMN27648647; strain SH9; scaffold assembly listed in existing public context metadata; download/re-annotate for seh ST1 bovine paper.
+GCF_051990445.1	ST1	China: Shanghai	not_available	bulk tank milk	2018	BioSample SAMN27648643; strain SH52; scaffold assembly listed in existing public context metadata; download/re-annotate for seh ST1 bovine paper.
+GCF_051990565.1	ST1	China: Shanghai	not_available	bulk tank milk	2018	BioSample SAMN27648639; strain SH43; contig assembly listed in existing public context metadata; download/re-annotate for seh ST1 bovine paper.

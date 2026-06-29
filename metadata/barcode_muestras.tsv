@@ -1,0 +1,25 @@
+barcode_num	barcode_id	muestra_id	fastq	estado	notas
+1	barcode01	17	secuencias_fastq/barcode01.fastq	asignado	
+2	barcode02	18	secuencias_fastq/barcode02.fastq	asignado	
+3	barcode03	21	secuencias_fastq/barcode03.fastq	asignado	
+4	barcode04	27	secuencias_fastq/barcode04.fastq	asignado	
+5	barcode05	28	secuencias_fastq/barcode05.fastq	asignado	
+6	barcode06	30	secuencias_fastq/barcode06.fastq	asignado	
+7	barcode07	35	secuencias_fastq/barcode07.fastq	asignado	
+8	barcode08	38	secuencias_fastq/barcode08.fastq	asignado	
+9	barcode09	52	secuencias_fastq/barcode09.fastq	asignado	
+10	barcode10	53	secuencias_fastq/barcode10.fastq	asignado	
+11	barcode11	58	secuencias_fastq/barcode11.fastq	asignado	
+12	barcode12	78	secuencias_fastq/barcode12.fastq	asignado	
+13	barcode13	84	secuencias_fastq/barcode13.fastq	asignado	
+14	barcode14	91	secuencias_fastq/barcode14.fastq	asignado	
+15	barcode15	94	secuencias_fastq/barcode15.fastq	asignado	
+16	barcode16	98	secuencias_fastq/barcode16.fastq	asignado	
+17	barcode17	101	secuencias_fastq/barcode17.fastq	asignado	
+18	barcode18	103	secuencias_fastq/barcode18.fastq	asignado	
+19	barcode19	107	secuencias_fastq/barcode19.fastq	asignado	
+20	barcode20	108	secuencias_fastq/barcode20.fastq	asignado	
+21	barcode21	202	secuencias_fastq/barcode21.fastq	asignado	
+22	barcode22	205	secuencias_fastq/barcode22.fastq	asignado	
+23	barcode23	207	secuencias_fastq/barcode23.fastq	asignado	
+24	barcode24	NA	secuencias_fastq/barcode24.fastq	sin_asignar	No aparece en la foto enviada
